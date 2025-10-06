@@ -1,0 +1,83 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(to right, #c01ad6f3, #8412b9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+.card {
+    background: rgba(158, 10, 10, 0.466);
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(199, 14, 106, 0.089);
+    width: 350px;
+    height: 400px;
+    text-align: center;
+    transition: background 0.7s ease;
+    transform: scale(0.8);
+}
+.card:hover {
+    transform: translateY(-10px);
+}
+.profile-image {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    overflow: hidden;
+    border: 3px solid #180217cc;
+    transition: trasform 0.3 ease;
+}
+.profile-image:hover{
+    transform:scale(1.1);
+}
+.profile-image img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+.card-title {
+    font-size: 22px;
+    color:#07050a;
+    margin-bottom: 10px;
+    transition: color 0.3s ease;
+}
+.card-title:hover{
+    color: #12091b;
+}
+.card-description{
+    font-size: 14px;
+    color: #0f0b0b;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+.social-icons{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    color: white;
+    text-decoration: none;
+    transition: transform 0.3s;
+}
+.social-icon:hover{
+    transform: scale(0.8) ;
+    
+
+}
